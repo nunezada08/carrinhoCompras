@@ -1,0 +1,113 @@
+.containerCarrinho {
+    background-color: rgb(255, 255, 255);
+    border-radius: 12px;
+    padding: 60px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.listaProdutos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.cardItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 31rem;
+    height: 8rem;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.cardItem:hover {
+    border-width: 2px;
+    border-color: #cce3ff;
+    transition: all 0.3s ease;
+    
+}
+
+.fotoProduto {
+    border-radius: 6px;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.infoProduto {
+    flex: 1;
+    margin-left: 20px;
+}
+
+.infoProduto h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.infoProduto p {
+    margin: 0;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.precoBox {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #021930;
+}
+
+.linhaDivisoria {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 20px 0;
+}
+
+.totalBox {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.valorDestaque {
+    color: #00ff6a;
+    font-size: 1.6rem;
+}
+
+.botaoFinalizar {
+    width: 100%;
+    padding: 15px;
+    background-color: #7dcbff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-top: 18px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.valorTotal {
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+.totalDiv {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2rem;
+    margin-top: 12px;
+}
+
+.botaoFinalizar:hover {
+    background-color: #2980b9;
+}

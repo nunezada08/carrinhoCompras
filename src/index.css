@@ -1,0 +1,18 @@
+/* Global reset and ensure root fills viewport */
+html, body, #root {
+	height: 100%;
+}
+
+html, body {
+	margin: 0;
+	padding: 0;
+}
+
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+
+/* Optional: ensure app container uses full viewport if using min-height:100vh */
+body {
+	min-height: 100vh;
+}
